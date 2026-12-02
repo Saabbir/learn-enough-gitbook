@@ -1,20 +1,6 @@
 # Table of Contents
 
-## Preface
-
-Why This Book Exists
-
-
-
-## How to Use This Book
-
-How to Get the Most from This Book
-
-
-
-## Part I
-
-### Foundations of AI and Modern Software Development
+## Part I - Foundations of AI and Modern Software Development
 
 #### Chapter 1
 
@@ -50,9 +36,7 @@ You'll understand the AI landscape, the terminology used throughout the book, an
 
 
 
-## Part II
-
-### Agentic Coding Fundamentals
+## Part II - Agentic Coding Fundamentals
 
 #### Chapter 8
 
@@ -88,9 +72,7 @@ You'll understand how AI agents think, plan, and execute tasks, and why agentic 
 
 
 
-## Part III
-
-### Getting Started with Claude Code and Cursor
+## Part III - Getting Started with Claude Code and Cursor
 
 #### Chapter 15
 
@@ -126,9 +108,7 @@ You'll have a complete development environment and be comfortable using Claude C
 
 
 
-## Part IV
-
-### Collaborating with AI
+## Part IV - Collaborating with AI
 
 #### Chapter 22
 
@@ -172,9 +152,7 @@ You'll know how experienced developers collaborate with AI instead of treating i
 
 
 
-## Part V
-
-### Context Engineering
+## Part V - Context Engineering
 
 #### Chapter 31
 
@@ -218,9 +196,7 @@ You'll understand why context engineering is one of the most valuable skills in 
 
 
 
-## Part VI
-
-### AI Development Tools
+## Part VI - AI Development Tools
 
 #### Chapter 40
 
@@ -268,9 +244,7 @@ You'll know how AI coding tools interact with external systems to become powerfu
 
 
 
-## Part VII
-
-### Shopify Theme Development with AI
+## Part VII - Shopify Theme Development with AI
 
 #### Chapter 50
 
@@ -334,9 +308,7 @@ You'll be able to use Claude Code and Cursor to build, improve, and maintain pro
 
 
 
-## Part VIII
-
-### Shopify App Development with AI
+## Part VIII - Shopify App Development with AI
 
 #### Chapter 64
 
@@ -380,9 +352,7 @@ You'll understand how AI can assist with building modern Shopify applications fr
 
 
 
-## Part IX
-
-### Testing and Quality
+## Part IX - Testing and Quality
 
 #### Chapter 73
 
@@ -410,9 +380,7 @@ You'll understand how to ensure AI generated code remains reliable, maintainable
 
 
 
-## Part X
-
-### Professional Development Workflows
+## Part X - Professional Development Workflows
 
 #### Chapter 78
 
@@ -440,9 +408,7 @@ You'll understand how AI fits into real software engineering teams and professio
 
 
 
-## Part XI
-
-### Advanced Agentic Development
+## Part XI - Advanced Agentic Development
 
 #### Chapter 83
 
@@ -458,9 +424,7 @@ You'll be able to build efficient, repeatable AI powered development workflows t
 
 
 
-## Part XII
-
-### Looking Ahead
+## Part XII - Looking Ahead
 
 #### The Future of AI Assisted Software Development
 

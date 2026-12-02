@@ -9,6 +9,8 @@ This article explains:
 * The most important Shopify objects and how they connect
 * Where niche objects fit (B2B, subscriptions, fulfillment)
 
+
+
 ## 🧠 How Shopify Models Ecommerce
 
 At its core, Shopify is built around **four primary ecommerce concepts**:
@@ -22,6 +24,8 @@ These objects form the backbone of nearly every Shopify store. Whether you’re 
 
 > **Key idea:** Shopify’s data model reflects _how commerce actually happens_, not just how data is stored.
 
+
+
 ## 🔁 How Shopify Models the Ecommerce Experience
 
 A standard ecommerce journey in Shopify looks like this:
@@ -33,6 +37,8 @@ A standard ecommerce journey in Shopify looks like this:
 5. The brand fulfills the order
 
 Let’s map each step to Shopify’s data objects.
+
+
 
 ## 1️⃣ Browsing Products on a Channel
 
@@ -67,6 +73,8 @@ Each variant has its own:
 
 Collections don’t sell anything directly—they _organize_ products for customers and admins.
 
+
+
 ## 2️⃣ Adding Items to the Cart
 
 When a customer adds items, Shopify creates a **cart**.
@@ -87,6 +95,8 @@ At this stage:
 
 > A cart is **temporary state**—it only becomes permanent after payment.
 
+
+
 ## 3️⃣ Initiating Checkout
 
 Checkout begins when the customer proceeds from the cart.
@@ -106,6 +116,8 @@ Shopify’s checkout typically produces:
 * **Order Status page**
 
 These pages are generated _after_ successful payment.
+
+
 
 ## 4️⃣ Payment Creates an Order
 
@@ -137,6 +149,8 @@ The **Order Status page** allows customers to:
 
 > **Key insight:** Payment is the event that transforms a cart into an order.
 
+
+
 ## 5️⃣ Fulfilling the Order
 
 After an order is created, it must be fulfilled.
@@ -155,9 +169,11 @@ Brands can fulfill:
 
 Tracking details are shared with the customer once shipped.
 
+
+
 ## 🧩 Core Ecommerce Objects in Shopify
 
-Below are the most important objects you’ll work with as a developer and how they fit together.
+Below are the most important objects _you’ll_ work with as a developer and how they fit together.
 
 #### Products
 
@@ -217,6 +233,8 @@ Defines alternate purchase options such as:
 * Pre-orders
 * Installments
 
+
+
 ## 🧩 Shopify Core Data Objects (Reference Table)
 
 | **Object**               | **Description**                                                                                       | **Connected resources**                                                     |
@@ -238,6 +256,8 @@ Defines alternate purchase options such as:
 | **Selling Plans**        | Defines alternate purchase options like subscriptions, pre-orders, or installments.                   | Products, Variants                                                          |
 | **Gift Cards**           | Represents store credit that can be issued, redeemed, and tracked.                                    | Customers, Orders                                                           |
 
+
+
 ## 🧠 How These Objects Work Together (Mental Model)
 
 Think of Shopify’s data model as a connected graph:
@@ -251,6 +271,8 @@ Think of Shopify’s data model as a connected graph:
 * **Selling Plans** → change how products are purchased
 
 Understanding these relationships makes theme logic, API usage, and integrations far more predictable.
+
+
 
 ## 🎯 Niche Objects & Advanced Use Cases (Especially B2B)
 
@@ -274,6 +296,8 @@ These objects allow:
 
 B2B stores model _organizational buying_, not just individual consumers.
 
+
+
 ## ✅ Summary (Key Takeaways)
 
 * Shopify models ecommerce around real-world workflows
@@ -283,6 +307,8 @@ B2B stores model _organizational buying_, not just individual consumers.
 * Markets and selling plans modify how products are sold
 * B2B introduces company-based relationships
 * Knowing object relationships is essential for quality development
+
+
 
 ## 📚 Further Reading
 

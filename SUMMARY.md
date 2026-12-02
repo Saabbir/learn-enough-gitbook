@@ -1,26 +1,10 @@
 # Table of contents
 
-## Git & GitHub
-
-* [GitHub CLI (gh) for day-to-day work](README.md)
-
-***
-
-* [👋 Welcome](<README (1).md>)
-
-## Server
-
-* [Roadmap](server/roadmap.md)
-* [What Is a Server?](server/what-is-a-server.md)
-
-## Linux
-
-* [Files, Permissions & Ownership](linux/files-permissions-and-ownership/README.md)
-  * [📘 Article 1: Reading ls -l: Understanding File Permissions from Scratch](linux/files-permissions-and-ownership/article-1-reading-ls-l-understanding-file-permissions-from-scratch.md)
+* [👋 Welcome](README.md)
 
 ## AI
 
-* [Stop Talking to Cursor Like Google: A Practical Guide to Writing Better AI Development Prompts](ai/stop-talking-to-cursor-like-google-a-practical-guide-to-writing-better-ai-development-prompts.md)
+* [A Practical Guide to Writing Better AI Development Prompts](ai/a-practical-guide-to-writing-better-ai-development-prompts.md)
 * [Agentic Coding with Claude Code](ai/agentic-coding-with-claude-code/README.md)
   * [Preface](ai/agentic-coding-with-claude-code/preface.md)
   * [How to Use This Book](ai/agentic-coding-with-claude-code/how-to-use-this-book.md)
@@ -31,12 +15,13 @@
     * [Part 3 — Why AI Changes More Than the Way We Write Code](ai/agentic-coding-with-claude-code/chapter-1-the-new-era-of-programming/part-3-why-ai-changes-more-than-the-way-we-write-code.md)
     * [Part 4 — Welcome to the Age of Agentic Coding](ai/agentic-coding-with-claude-code/chapter-1-the-new-era-of-programming/part-4-welcome-to-the-age-of-agentic-coding.md)
 
-## HTTP
-
-* [Debugging with HAR Files: A Complete Guide for Web Developers](http/debugging-with-har-files-a-complete-guide-for-web-developers.md)
-
 ## Shopify
 
+* [Shopify 101](shopify/shopify-academy/README.md)
+  * [Introduction to Shopify](shopify/shopify-academy/introduction-to-shopify.md)
+  * [How to Develop on Shopify: Dev Stores, Partners, and Tools](shopify/shopify-academy/how-to-develop-on-shopify-dev-stores-partners-and-tools.md)
+  * [Exploring the Shopify Admin: A Beginner’s Guide to the Core of Your Store](shopify/shopify-academy/exploring-the-shopify-admin-a-beginners-guide-to-the-core-of-your-store.md)
+  * [Shopify’s Data Model: Core Objects & How Shopify Models Ecommerce](shopify/shopify-academy/shopifys-data-model-core-objects-and-how-shopify-models-ecommerce.md)
 * [Shopify Theme Development](shopify/shopify-theme-development/README.md)
   * [Mastering Shopify Theme Architecture](shopify/shopify-theme-development/mastering-shopify-theme-architecture.md)
   * [Understanding Shopify Sections & Blocks: The Heart of Modern Theme Architecture](shopify/shopify-theme-development/understanding-shopify-sections-and-blocks-the-heart-of-modern-theme-architecture.md)
@@ -63,11 +48,6 @@
     * [Setting Up a Tunnel (Cloudflare or ngrok)](shopify/shopify-app-development/shopify-oauth/setting-up-a-tunnel-cloudflare-or-ngrok.md)
     * [Verify Access Token](shopify/shopify-app-development/shopify-oauth/verify-access-token.md)
     * [Calling Shopify Admin API (Properly & Cleanly)](shopify/shopify-app-development/shopify-oauth/calling-shopify-admin-api-properly-and-cleanly.md)
-* [Shopify Academy](shopify/shopify-academy/README.md)
-  * [Introduction to Shopify](shopify/shopify-academy/introduction-to-shopify.md)
-  * [How to Develop on Shopify: Dev Stores, Partners, and Tools](shopify/shopify-academy/how-to-develop-on-shopify-dev-stores-partners-and-tools.md)
-  * [Exploring the Shopify Admin: A Beginner’s Guide to the Core of Your Store](shopify/shopify-academy/exploring-the-shopify-admin-a-beginners-guide-to-the-core-of-your-store.md)
-  * [Shopify’s Data Model: Core Objects & How Shopify Models Ecommerce](shopify/shopify-academy/shopifys-data-model-core-objects-and-how-shopify-models-ecommerce.md)
 * [Shopify Analytics & Tag Audit Series](shopify/shopify-analytics-and-tag-audit-series/README.md)
   * [📘 ARTICLE 01 — How Website Tracking Works](shopify/shopify-analytics-and-tag-audit-series/article-01-how-website-tracking-works.md)
   * [📘 ARTICLE 02 — Introduction to Google Analytics](shopify/shopify-analytics-and-tag-audit-series/article-02-introduction-to-google-analytics.md)
@@ -75,6 +55,24 @@
   * [📘 ARTICLE 04 — Understanding Google Tag Manager](shopify/shopify-analytics-and-tag-audit-series/article-04-understanding-google-tag-manager.md)
   * [📘 ARTICLE 05 — Understanding Google Tag IDs and Script Types](shopify/shopify-analytics-and-tag-audit-series/article-05-understanding-google-tag-ids-and-script-types.md)
 * [Google Wants Your Shopify Tags in the Google & YouTube App: What That Means for GA4 and GTM](shopify/google-wants-your-shopify-tags-in-the-google-and-youtube-app-what-that-means-for-ga4-and-gtm.md)
+
+## Git & GitHub
+
+* [GitHub CLI (gh) for day-to-day work](<README (1).md>)
+
+## Server
+
+* [Roadmap](server/roadmap.md)
+* [What Is a Server?](server/what-is-a-server.md)
+
+## Linux
+
+* [Files, Permissions & Ownership](linux/files-permissions-and-ownership/README.md)
+  * [📘 Article 1: Reading ls -l: Understanding File Permissions from Scratch](linux/files-permissions-and-ownership/article-1-reading-ls-l-understanding-file-permissions-from-scratch.md)
+
+## HTTP
+
+* [Debugging with HAR Files: A Complete Guide for Web Developers](http/debugging-with-har-files-a-complete-guide-for-web-developers.md)
 
 ## Node.js
 
