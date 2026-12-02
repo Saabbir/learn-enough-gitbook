@@ -1,8 +1,12 @@
----
-description: https://chatgpt.com/share/6b1085aa-4820-83ec-b04e-374f885b2414
----
-
 # Shopify App Development from Scratch
+
+{% hint style="info" %}
+Public Link: [https://chatgpt.com/share/6b1085aa-4820-83ec-b04e-374f885b2414](https://chatgpt.com/share/6b1085aa-4820-83ec-b04e-374f885b2414)
+
+Chat Link: [https://chatgpt.com/g/g-p-69d52f39484c81919c93e51091631ca5-seko-shopify-connector-app-using-node-js/c/6976783d-6d04-8385-8b53-b9212bbb828f](https://chatgpt.com/g/g-p-69d52f39484c81919c93e51091631ca5-seko-shopify-connector-app-using-node-js/c/6976783d-6d04-8385-8b53-b9212bbb828f)
+
+Chat Title: BUILD\_A\_SHOPIFY\_APP
+{% endhint %}
 
 ## What You’ll Build by the End
 

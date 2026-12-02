@@ -1,19 +1,5 @@
 # Part 1 — Foundations of AI and Modern Software Development
 
-## Estimated Reading Time
-
-Approximately 35 minutes
-
-
-
-## Prerequisites
-
-None.
-
-This is the first chapter of the book.
-
-
-
 ## After Completing This Chapter, You Will Be Able To
 
 ✓ Explain how software development has evolved over the past several decades.
