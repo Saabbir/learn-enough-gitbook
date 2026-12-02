@@ -6,6 +6,10 @@ description: >-
 
 # 📚 Google Analytics (GA4) for Developers
 
+{% hint style="info" %}
+Source: [https://chatgpt.com/share/6b108c46-a9e0-83e8-88a1-f82269629afd](https://chatgpt.com/share/6b108c46-a9e0-83e8-88a1-f82269629afd)
+{% endhint %}
+
 ## The Practical 80/20 Handbook
 
 #### Audience
